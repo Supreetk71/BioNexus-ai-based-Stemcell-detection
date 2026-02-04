@@ -1,0 +1,16 @@
+{
+    "folders": [
+		{
+			"path": "../../backend"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../test data for upload"
+		},
+		{
+			"path": "../../Bio-Nexsus-ML-Models-main"
+		}
+	]
+}
